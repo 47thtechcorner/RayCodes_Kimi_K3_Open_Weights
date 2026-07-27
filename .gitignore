@@ -1,0 +1,23 @@
+# Python Virtual Environments & Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+kimi_env/
+.env
+.venv/
+
+# Large Model & Weight Files
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.h5
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
